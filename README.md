@@ -6,7 +6,7 @@
 ![Assessment](https://img.shields.io/badge/Assessment-Black%20Box-0066cc?style=for-the-badge)
 ![Risk](https://img.shields.io/badge/Overall%20Risk-CRITICAL-d32f2f?style=for-the-badge)
 ![Findings](https://img.shields.io/badge/Findings-7-orange?style=for-the-badge)
-![Critical](https://img.shields.io/badge/Critical-3-red?style=for-the-badge)
+![Critical](https://img.shields.io/badge/Critical-4-red?style=for-the-badge)
 ![High](https://img.shields.io/badge/High-2-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Authorized-brightgreen?style=for-the-badge)
 
