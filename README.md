@@ -8,6 +8,7 @@
 ![Findings](https://img.shields.io/badge/Findings-7-orange?style=for-the-badge)
 ![Critical](https://img.shields.io/badge/Critical-4-red?style=for-the-badge)
 ![High](https://img.shields.io/badge/High-2-orange?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Mefium-1-yellow?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Authorized-brightgreen?style=for-the-badge)
 
 ⚠️ **Overall risk rating: CRITICAL.** This authorized assessment traced a complete attack path — starting from a public-facing login form and ending with unrestricted access to confidential patient records, internal staff payroll data, and private shareholder ownership details.
